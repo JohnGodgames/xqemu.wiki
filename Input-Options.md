@@ -1,4 +1,4 @@
-# Input Options
+# About XID and QEMU USB
 
 The Xbox uses so called Xbox Input Devices (XID).
 The hardware side is USB with a different plug while the software side is USB without HID-descriptors.
