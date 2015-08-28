@@ -49,7 +49,7 @@ Switch to the branch you want to upload to github (Again: `git checkout <name-of
 ### Deleting old branches you don't need anymore (Done sometimes)
 
 To delete a local branch you can use `git branch -D <name-of-branch>`
-To delete a branch from github you can use `git push :<name-of-branch>`
+To delete a branch from github you can use `git push origin :<name-of-branch>`
 
 # XQEMU notes
 
