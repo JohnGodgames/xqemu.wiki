@@ -28,6 +28,7 @@ Now you can create your test branch:
 1. Find out which branches exist with `git branch -a`. You'll only be interested in those branches starting with "remotes/" (Your own branches will be called "remotes/origin/<branch-name>". The offical version of xqemu should be listed as "remotes/espes/xbox")
 1. First you should switch to the state of the offical branch using 'git checkout espes/xbox'.
 1. Now you create (and switch to) the actual test branch using 'git checkout -b <name-of-your-test-branch>'
+1. Upload your newly created branch to github using `git push --set-upstream origin <name-of-your-test-branch>` so git knows where to upload to in the future
 
 ### Mix different branches into one (Done sometimes)
 
